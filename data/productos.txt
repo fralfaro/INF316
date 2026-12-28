@@ -1,0 +1,4 @@
+Teclado
+Mouse
+Monitor
+Impresora
